@@ -1,0 +1,65 @@
+﻿  CppCLR_WinformsProjekt.cpp
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\data_format.h(22,14): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(21,19): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(24,15): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(356,44): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(358,44): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(431,1): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(435,1): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(482,13): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(483,13): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(485,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(486,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(496,28): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(497,38): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(505,19): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(506,24): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(507,34): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(517,24): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(518,29): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(519,39): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(534,21): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(535,32): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(536,42): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(553,20): warning C4477: 'fscanf' : format string '%f' requires an argument of type 'float *', but variadic argument 1 has type 'int *'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(547,14): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(548,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(549,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(550,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(551,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(553,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(554,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(556,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(558,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(566,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(568,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(570,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(578,1): warning C4305: '=': truncation from 'double' to 'float'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(596,35): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(597,35): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(598,33): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(599,33): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(615,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(627,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(644,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(675,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(699,21): warning C4477: 'fprintf' : format string '%f' requires an argument of type 'double', but variadic argument 1 has type 'int'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(694,14): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(714,20): warning C4477: 'fscanf' : format string '%f' requires an argument of type 'float *', but variadic argument 1 has type 'int *'
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(709,14): warning C4996: 'fopen': This function or variable may be unsafe. Consider using fopen_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(710,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(711,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(712,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(713,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(714,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(715,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(716,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(717,6): warning C4996: 'fscanf': This function or variable may be unsafe. Consider using fscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(731,56): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(732,56): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(769,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(770,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(771,86): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\user\source\repos\CppCLR_WinformsProjekt1\CppCLR_WinformsProjekt1\Form1.h(772,86): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  AssemblyInfo.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  CppCLR_WinformsProjekt1.vcxproj -> C:\Users\user\source\repos\CppCLR_WinformsProjekt1\Debug\CppCLR_WinformsProjekt1.exe
